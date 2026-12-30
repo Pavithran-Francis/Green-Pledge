@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Green Pledge</title>
+  <meta name="description" content="Photos showing the impact of climate change.">
+  <link rel="icon" href="../assets/images/brand/favicon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../pages/home.html"><img src="../assets/images/brand/leaf.webp" alt="" width="46" height="45">Green Pledge</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Main">
+        <ul>
+          <li><a href="../pages/home.html">Home</a></li>
+          <li><a href="../pages/home.html#learn">Learn</a></li>
+          <li><a href="../pages/gallery.html" aria-current="page">Gallery</a></li>
+          <li><a href="../pages/shop.html">Shop</a></li>
+          <li><a href="../pages/team.html">Team</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+          <li><a href="../pages/feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="wrap page-head">
+      <h1>What climate change looks like</h1>
+      <p class="lead">Choose a photo to read the story behind it.</p>
+    </div>
+    <div class="wrap page-body">
+      <ul class="gallery">
+        <li>
+          <button type="button" data-description="Rising temperatures are speeding up the loss of sea ice and glaciers. Melting glaciers raise sea levels, and the ecosystems that depend on the ice are disrupted.">
+            <img src="../assets/images/gallery/melting-ice.webp" alt="Icebergs drifting in open water">
+            <span>Melting sea ice and glaciers</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-description="As temperatures rise and habitats change, many species struggle to survive. Losing them weakens ecosystems and everything those ecosystems do for us.">
+            <img src="../assets/images/gallery/extinction.webp" alt="A herd of elephants at a waterhole">
+            <span>Extinction</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-description="Heatwaves, droughts, floods and hurricanes are becoming more frequent or more intense. They threaten lives, damage infrastructure and disrupt economies.">
+            <img src="../assets/images/gallery/drought.webp" alt="Dead trees on dry, cracked land">
+            <span>Extreme weather</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-description="Clearing land for farming, logging and building releases stored carbon. It also leaves fewer trees to absorb the greenhouse gases we produce.">
+            <img src="../assets/images/gallery/deforestation.webp" alt="One tall tree left standing in a cleared forest">
+            <span>Deforestation</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-description="Climate change affects health through extreme weather, infectious disease, pollution, and shortages of food and water. It also harms mental health, and vulnerable people are hit hardest.">
+            <img src="../assets/images/gallery/human-health.webp" alt="A person in a face mask with smoking chimneys behind them">
+            <span>Human health</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" data-description="Oceans are becoming warmer and more acidic, and hold less oxygen. That puts marine life at risk, along with the people who depend on it.">
+            <img src="../assets/images/gallery/marine-ecosystems.webp" alt="A dead fish washed up on a beach">
+            <span>Marine ecosystems</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+      <img id="viewerImage" src="../assets/images/gallery/melting-ice.webp" alt="">
+      <div class="viewer-text">
+        <button class="link-btn viewer-close" type="button" id="closeViewer">Close</button>
+        <div aria-live="polite">
+          <h2 id="viewerTitle">Photo</h2>
+          <p id="viewerDescription" style="margin-top:1rem"></p>
+        </div>
+        <div class="btn-row">
+          <button class="btn quiet" type="button" id="previous">Previous</button>
+          <button class="btn quiet" type="button" id="next">Next</button>
+        </div>
+        <div class="viewer-options">
+          <label>Font
+            <select id="font">
+              <option value="">Standard</option>
+              <option>Arial</option>
+              <option>Georgia</option>
+              <option>Tahoma</option>
+              <option>Verdana</option>
+              <option>Times New Roman</option>
+            </select>
+          </label>
+          <label>Background
+            <input type="color" id="colour" value="#e4f0ec">
+          </label>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Green Pledge</h2>
+          <p>A student project supporting UN Sustainable Development Goal 13, climate action.</p>
+        </div>
+        <div>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="../pages/learn/climate-change.html">Climate change, explained</a></li>
+            <li><a href="../pages/learn/causes.html">What causes climate change</a></li>
+            <li><a href="../pages/learn/initiatives.html">What Green Pledge does</a></li>
+            <li><a href="../pages/learn/vision-and-mission.html">Our vision and mission</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:info@greenpledge.com">info@greenpledge.com</a></li>
+            <li><a href="tel:+94000111000">+94 000 111 000</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/">Instagram</a></li>
+            <li><a href="https://x.com/">X</a></li>
+            <li><a href="https://www.whatsapp.com/">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-end">
+        <a href="../pages/sitemap.html">Sitemap</a>
+        <a href="#content">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

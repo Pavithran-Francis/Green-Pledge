@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Green Pledge</title>
+  <meta name="description" content="Make a climate pledge you can keep, and learn about UN Sustainable Development Goal 13.">
+  <link rel="icon" href="../assets/images/brand/favicon.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/home.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../pages/home.html"><img src="../assets/images/brand/leaf.webp" alt="" width="46" height="45">Green Pledge</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="site-nav" id="menu" aria-label="Main">
+        <ul>
+          <li><a href="../pages/home.html" aria-current="page">Home</a></li>
+          <li><a href="../pages/home.html#learn">Learn</a></li>
+          <li><a href="../pages/gallery.html">Gallery</a></li>
+          <li><a href="../pages/shop.html">Shop</a></li>
+          <li><a href="../pages/team.html">Team</a></li>
+          <li><a href="../pages/profile.html">Profile</a></li>
+          <li><a href="../pages/feedback.html">Feedback</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="pledge" aria-label="Make your pledge">
+      <video autoplay muted loop playsinline poster="../assets/images/backgrounds/sea.webp" aria-hidden="true">
+        <source src="../assets/video/sea.mp4" type="video/mp4">
+      </video>
+      <div class="wrap">
+        <h1>Climate action starts with a promise you can keep. Make yours.</h1>
+
+        <form id="pledgeForm" novalidate>
+          <p class="pledge-line">
+            I, <label class="sr-only" for="pledgeName">your name</label><input class="blank" id="pledgeName" type="text" maxlength="40" placeholder="your name" autocomplete="name">,
+            pledge to <label class="sr-only" for="pledgeAction">what you will do</label><span class="pick"><span class="blank" aria-hidden="true">walk or cycle short trips</span><select id="pledgeAction">
+              <option>walk or cycle short trips</option>
+              <option>go by bus or train</option>
+              <option>choose renewable power</option>
+              <option>switch off what I am not using</option>
+              <option>eat a plant-based meal</option>
+              <option>carry my own bag and bottle</option>
+              <option>care for a local green space</option>
+              <option>speak up for climate policy</option>
+            </select></span>
+            <label class="sr-only" for="pledgeOften">how often</label><span class="pick"><span class="blank" aria-hidden="true">every week</span><select id="pledgeOften">
+              <option>every day</option>
+              <option selected>every week</option>
+              <option>every month</option>
+            </select></span>.
+          </p>
+          <p class="error" id="pledgeNameError" role="alert"></p>
+          <div class="btn-row">
+            <button class="btn">Sign the pledge</button>
+          </div>
+        </form>
+
+        <div id="signed" tabindex="-1" hidden>
+          <p class="pledge-line">I, <span class="written" id="signedName"></span>, pledge to <span class="written" id="signedAction"></span> <span class="written" id="signedOften"></span>.</p>
+          <p class="signature">Signed on <span id="signedDate"></span>
+            <svg class="butterfly" viewBox="0 0 48 48" aria-hidden="true">
+              <g class="wing" fill="#ff6a33" stroke="#3a1408" stroke-width="1.5" stroke-linejoin="round">
+                <path d="M23 23C17 8 5 5 3 10c-1 8 8 15 20 15zM23 25c-9 0-15 5-13 11 3 5 11 1 13-9z"/>
+                <path d="M25 23C31 8 43 5 45 10c1 8-8 15-20 15zM25 25c9 0 15 5 13 11-3 5-11 1-13-9z"/>
+              </g>
+              <path d="M24 17v18M24 17l-4-7M24 17l4-7" fill="none" stroke="#3a1408" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </p>
+          <div class="btn-row">
+            <a class="btn" href="profile.html">Build your profile</a>
+            <button class="btn quiet" type="button" id="changePledge">Change pledge</button>
+          </div>
+        </div>
+      </div>
+      <button class="video-toggle" type="button">Pause video</button>
+    </section>
+
+    <section class="section">
+      <div class="wrap goal">
+        <div>
+          <h2>We support Goal 13: take urgent action to combat climate change and its impacts</h2>
+          <p class="lead">It is one of the 17 Sustainable Development Goals set by the United Nations. Green Pledge turns it into things one person can do, and explains the science behind them.</p>
+        </div>
+        <img src="../assets/images/products/donation.webp" alt="UN Sustainable Development Goal 13, climate action" width="480" height="480">
+      </div>
+    </section>
+
+    <section class="section foam">
+      <div class="wrap">
+        <h2>Four places to start</h2>
+        <ul class="actions">
+          <li>
+            <h3>Reduce your carbon footprint</h3>
+            <p>Start with the trips you make most. Short ones are the easiest to walk, cycle or share.</p>
+            <button class="btn quiet" type="button" data-pledge="walk or cycle short trips" aria-label="Pledge this: walk or cycle short trips">Pledge this</button>
+          </li>
+          <li>
+            <h3>Use renewable energy</h3>
+            <p>Choose solar or wind power where you can, and use less of everything else.</p>
+            <button class="btn quiet" type="button" data-pledge="choose renewable power" aria-label="Pledge this: choose renewable power">Pledge this</button>
+          </li>
+          <li>
+            <h3>Support conservation</h3>
+            <p>Protect wildlife and natural habitats, beginning with the green space nearest you.</p>
+            <button class="btn quiet" type="button" data-pledge="care for a local green space" aria-label="Pledge this: care for a local green space">Pledge this</button>
+          </li>
+          <li>
+            <h3>Push for policy change</h3>
+            <p>Ask the people who represent you to back policies that protect the climate.</p>
+            <button class="btn quiet" type="button" data-pledge="speak up for climate policy" aria-label="Pledge this: speak up for climate policy">Pledge this</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="wrap">
+        <h2>Learn what is behind it</h2>
+        <div class="reading">
+          <a href="learn/climate-change.html">
+            <img src="../assets/images/gallery/melting-ice.webp" alt="" loading="lazy">
+            <h3>Climate change, explained</h3>
+            <p>What is happening, why, and what it means for people.</p>
+          </a>
+          <a href="learn/causes.html">
+            <img src="../assets/images/learn/fossil-fuels.webp" alt="" loading="lazy">
+            <h3>What causes climate change</h3>
+            <p>Ten causes, human and natural, and how much each one matters.</p>
+          </a>
+          <a href="learn/initiatives.html">
+            <img src="../assets/images/backgrounds/forest.webp" alt="" loading="lazy">
+            <h3>What Green Pledge does</h3>
+            <p>Our initiatives, why they matter and how to join in.</p>
+          </a>
+          <a href="learn/vision-and-mission.html">
+            <img src="../assets/images/backgrounds/lake.webp" alt="" loading="lazy">
+            <h3>Our vision and mission</h3>
+            <p>The future we want and how we hope to reach it.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h2>Green Pledge</h2>
+          <p>A student project supporting UN Sustainable Development Goal 13, climate action.</p>
+        </div>
+        <div>
+          <h2>Learn</h2>
+          <ul>
+            <li><a href="../pages/learn/climate-change.html">Climate change, explained</a></li>
+            <li><a href="../pages/learn/causes.html">What causes climate change</a></li>
+            <li><a href="../pages/learn/initiatives.html">What Green Pledge does</a></li>
+            <li><a href="../pages/learn/vision-and-mission.html">Our vision and mission</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:info@greenpledge.com">info@greenpledge.com</a></li>
+            <li><a href="tel:+94000111000">+94 000 111 000</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="https://www.instagram.com/">Instagram</a></li>
+            <li><a href="https://x.com/">X</a></li>
+            <li><a href="https://www.whatsapp.com/">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-end">
+        <a href="../pages/sitemap.html">Sitemap</a>
+        <a href="#content">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
